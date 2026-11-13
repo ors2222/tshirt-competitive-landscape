@@ -1,21 +1,26 @@
 # Sources and method
 
-## Primary and first-party pages
+## First-party product pages reviewed November 12, 2026
 
-- [UNIQLO U.S. women's Crew Neck T-Shirt, product 483456](https://www.uniqlo.com/us/en/products/E424873-000/00?colorDisplayCode=00) — white option, sizes, price, page rating and controls observed November 3, 2026.
-- [UNIQLO U.S. store](https://www.uniqlo.com/us/en/) — retail context; a separate men's product screenshot showed $24.90 and an add-to-cart interruption. The product-specific men's URL was not retained.
-- [Michaels search for “blank t-shirt”](https://www.michaels.com/search?q=blank%20t-shirt) — retailer listing/cart observations for a Gildan white adult tee, size L.
-- [Gildan U.S.](https://www.gildan.com/) — direct site returned 403 during the capture; no direct product page was reviewed.
-- [Custom Ink products](https://www.customink.com/products/) — Gildan Softstyle product, design tools, order flow, and displayed starting-price observation.
-- [Stüssy Derby Tee - White](https://www.stussy.com/collections/tees/products/1905206-derby-tee-white) — one fit-description and measurement-layout reference only.
+- [Brain Dead Logohead T-shirt — White](https://wearebraindead.com/collections/all/products/brain-dead-logo-head-t-shirt-white-1?variant=45496768659587) — listed price, color, material, graphic description, and size controls reviewed Nov. 12, 2026. Stock was not independently confirmed.
+- [Stüssy Basic Tee — White](https://www.stussy.com/products/1905000-basic-stussy-tee-white?country=US) — listed price, fit/material statements, brand graphic, and flat-measurement size guide reviewed Nov. 12, 2026.
+
+## First-party pages in the November 3, 2026 capture
+
+The underlying comparison and screenshots are in the separate [Brand Studio competitive report](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md).
+
+- [UNIQLO U.S. women's Crew Neck T-Shirt, product 483456](https://www.uniqlo.com/us/en/products/E424873-000/00?colorDisplayCode=00) — white option, sizes, price, rating, and controls in the Nov. 3 capture.
+- [Michaels U.S. search for “blank T-shirt”](https://www.michaels.com/search?q=blank%20t-shirt) — retailer listing/cart observations for a Gildan white adult tee; not a Gildan-owned product page.
+- [Gildan U.S.](https://www.gildan.com/) — direct site returned 403 during that session; no direct product page was assessed.
+- [Custom Ink products](https://www.customink.com/products/) — Gildan Softstyle white option, design/order flow, and displayed starting-price observation. The final quote was not reached.
 
 ## Interpretation references
 
-- Robert Cialdini, [Seven Principles of Persuasion](https://www.influenceatwork.com/7-principles-of-persuasion/) — vocabulary for discussing visible interface cues; the capture does not establish intent or sales effect.
-- Victoria and Albert Museum, [What was Modernism?](https://www.vam.ac.uk/articles/what-was-modernism) and [What is Postmodernism?](https://www.vam.ac.uk/articles/what-is-postmodernism) — historical design context, not classification claims about these retailers.
+- Robert Cialdini, [Seven Principles of Persuasion](https://www.influenceatwork.com/7-principles-of-persuasion/) — vocabulary for discussing visible page cues; this research does not establish brand intent or a sales effect.
+- Victoria and Albert Museum, [What was Modernism?](https://www.vam.ac.uk/articles/what-was-modernism) and [What is Postmodernism?](https://www.vam.ac.uk/articles/what-is-postmodernism) — historical design context, not definitive labels for these retailers.
 
 ## Method and limits
 
-The source comparison records observed page content, controls, price snapshots, and where attempted buying paths stopped. It is a small desk-research sample from November 3, 2026, not a market-size estimate, customer study, product test, or controlled competitor analysis. No purchase was made and no order was completed. Some checkout screens and prefilled fields were not submitted. Captured details can change.
+The November 3 work recorded page content, controls, displayed prices, and where attempted buying paths stopped. The November 12 update reviewed the two linked first-party streetwear product pages and recorded their visible product facts. This is a small desk-research sample, not a market-size estimate, customer study, product test, or controlled competitor analysis. No purchase, customer interview, peer review, or material-compatibility test was conducted for this update. Sites and product states can change.
 
-The related source report and screenshot records are in the separate Brand Studio repository's `feature/brand-001` branch. This review repository summarizes the useful findings and links to the source; it does not republish those screenshot assets.
+The research page labels observations separately from interpretations and hypotheses. See [Research-to-design record](/research), [Competitive landscape](/competition), and the earlier [Brand Studio source report](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md).

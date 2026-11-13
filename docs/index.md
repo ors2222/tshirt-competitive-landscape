@@ -5,53 +5,49 @@ titleTemplate: White tee, clear choices
 hero:
   name: Blank Theory
   text: White T-shirt market notes
-  tagline: A source-backed comparison of ready-to-wear basics, craft blanks, and custom apparel—plus a practical path for testing a more creative offer.
+  tagline: A source-backed comparison of everyday basics, blank-shirt retail, streetwear graphics, and custom apparel—plus a careful path to a more creative offer.
   actions:
     - theme: brand
+      text: Read the research-to-design record
+      link: /research
+    - theme: alt
       text: Explore the competitive landscape
       link: /competition
-    - theme: alt
-      text: Review the next decisions
-      link: /opportunities
 features:
-  - title: Three different jobs
-    details: UNIQLO sells a ready-to-wear basic. Michaels lists a Gildan blank. Custom Ink helps buyers design and order decorated apparel.
+  - title: What the pages show
+    details: Compare UNIQLO, Stüssy, Brain Dead, Michaels/Gildan, and Custom Ink with dated sources and limits.
     link: /competition
     linkText: Compare the offers
-  - title: A hypothesis to test
-    details: Creative self-expression may be a useful direction, but paint suitability, fabric details, fit, and audience demand are not verified yet.
+  - title: Audience is a hypothesis
+    details: The working audience is a creative wearer choosing a blank for personal expression; the graphic-led streetwear position is the contrast.
+    link: /research
+    linkText: Trace evidence to a decision
+  - title: Claims need checks
+    details: Fit, fabric, care, paint compatibility, and customer demand remain unverified for the Blank Theory shirt.
     link: /opportunities
-    linkText: See the evidence gaps
-  - title: Concepts are concepts
-    details: Review three proposed directions for product-page storytelling. They are not user-tested designs or evidence of demand.
-    link: /concepts
-    linkText: Open the concept board
+    linkText: See what to verify
 ---
 
 ## What this board is for
 
-This is a review space for the plain white T-shirt project: what the existing competitor research actually observed, what it might mean for **Blank Theory**, and what should be checked before the product page makes a promise.
+This is a review space for the plain white T-shirt project: what the comparison pages showed, what they might mean for **Blank Theory**, and what should be checked before the product page makes a promise.
 
-The source report is dated **November 3, 2026**. Prices are snapshots from different products and purchase paths, not a controlled price comparison. No order was placed. The proposed audience and brand direction remain hypotheses.
+The original competitor capture is dated **November 3, 2026**. Stüssy and Brain Dead product pages were reviewed **November 12, 2026**. Prices and page states are dated observations, not controlled comparisons. No purchase, product test, or customer interview was conducted.
 
 <div class="callout">
-<strong>Current read:</strong> “A blank you can make your own” is not enough by itself. Custom Ink already foregrounds customization, while Michaels offers a low-cost blank. A stronger, supportable difference could be a clearer creative-use guide and more trustworthy product information—but only after the actual shirt and use case are checked.
+<strong>Current working direction:</strong> Design for the creative wearer who may want to make a plain white tee their own. This is an unvalidated audience hypothesis. Show the exact shirt and verified facts; do not promise paint compatibility or imply supplies and printing are included.
 </div>
 
-## The short version
+## Research trail
 
-| Buyer question | What the observed sites help with | What Blank Theory still needs |
-| --- | --- | --- |
-| Is this an everyday shirt? | UNIQLO presents a ready-to-wear basic with sizes, imagery, and retail controls. | Identify the actual blank, fabric, fit, care, and measurements. |
-| Is it a low-cost blank for a project? | Michaels showed a Gildan tee at $3.29 in a size-L cart snapshot. | Decide whether the offer includes only the shirt or anything else. |
-| Can I customize the garment? | Custom Ink provides a design and group-order workflow; its captured price began at $7.75 per item. | Decide if the brand sells a blank, a design service, or a validated creative-use experience. |
-| Can I paint or write on it? | The current comparison does not prove paint compatibility for the intended shirt. | Verify fabric, materials, wash behavior, and care before saying yes. |
+Start at [Research-to-design record](/research) to follow a dated source observation into the working audience, proposed product-page feature, and check. The peer review request is open in [GitHub issue #6](https://github.com/ors2222/tshirt-competitive-landscape/issues/6); classmate feedback and reviewer retry are still pending.
 
-## How to use the board
+## Use the board
 
-- [Competitive landscape](/competition) keeps observed facts separate from interpretation.
-- [Product opportunities](/opportunities) ranks decisions and evidence to gather.
-- [Design concepts](/concepts) gives the team a few directions to react to.
-- [Sources and method](/sources) links to original pages and records limits.
+- [Competitive landscape](/competition) summarizes page observations and interpretations.
+- [Product opportunities](/opportunities) lists evidence to gather before making product claims.
+- [Design concepts](/concepts) keeps proposed page directions untested until review.
+- [Sources and method](/sources) links to original pages and research limits.
+- [Project plan and issues](/project-plan) and [revisions](/revisions) record open work and material updates.
 
-The project implementation remains in the separate [Brand Studio repository](https://github.com/ors2222/is117-brand-studio). This board does not copy its storefront, screenshots, or private working files.
+The storefront implementation remains in the separate [Brand Studio repository](https://github.com/ors2222/is117-brand-studio).

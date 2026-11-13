@@ -1,30 +1,32 @@
 # Competitive landscape
 
-**Observed November 3, 2026.** The four names below occupy different parts of the market. They are useful reference points, not interchangeable shirt brands.
+**Historical capture:** November 3, 2026 for UNIQLO, Michaels/Gildan, and Custom Ink.  
+**Streetwear page review:** November 12, 2026 for Stüssy and Brain Dead.
 
-## Comparison at a glance
+These references occupy different roles. The price and product examples are not a controlled, like-for-like comparison.
 
-| Reference | What was observed | Purchase path | Signals and interface | What it means for this project |
-| --- | --- | --- | --- | --- |
-| [UNIQLO](https://www.uniqlo.com/us/en/products/E424873-000/00?colorDisplayCode=00) | Women's Crew Neck T-Shirt, white; $19.90; sizes XXS–XXL; 4.7 rating with 999+ reviews in the captured page. A different men's crew neck screenshot showed $24.90. | Direct ready-to-wear retail. The men's add-to-cart attempt returned a high-traffic message; checkout was not reached. | Product-first grid, color and size controls, size guide, shipping and store availability; “Bestseller” and rating on product page. | A polished basic can compete on easy choice, styling, reliable product details, and retail trust. Price examples are different products, not one price change. |
-| [Michaels](https://www.michaels.com/search?q=blank%20t-shirt) / [Gildan](https://www.gildan.com/) | Michaels listing for Gildan Short Sleeve Adult T-Shirt, white size L; one cart item showed $3.29. The Gildan-owned U.S. site returned 403 in the research session. | Search, filter, cart, and a checkout path that did not advance past the account/guest choice. No order placed. | Practical catalog filters and cart controls; a sale banner was visible. | Establishes a low-price blank reference in this retail channel only. Do not treat Michaels' page as Gildan's own brand experience. |
-| [Custom Ink](https://www.customink.com/products/) | Gildan Softstyle Jersey T-shirt with white option; displayed starting price from $7.75 per item; minimum one; “Best Seller” and review information. | Design Lab, buy-and-ship or fundraiser, shipping choices, collecting sizes, then quote steps. Final quote was not reached. | Text/art/upload tools, group coordination, rating and popularity cues. | Custom Ink already owns a clear customization workflow. A new brand should not imply it provides the same service unless it actually does. |
-| [Stüssy fit reference](https://www.stussy.com/collections/tees/products/1905206-derby-tee-white) | One product page calls the tee “relaxed fit” and links a garment-flat size guide with chest, length, and sleeve measurements. | Product details next to size selection. | Fit wording and measurement method are available close to the selection task. | A useful example of clear size guidance only. It is another shirt, not evidence about this project's garment or fit. |
+## White tee and creative-use comparison
 
-## What the research does and does not say
+| Reference | Role and observation | Reading for Blank Theory |
+| --- | --- | --- |
+| [UNIQLO U women's Crew Neck T-Shirt](https://www.uniqlo.com/us/en/products/E424873-000/00?colorDisplayCode=00) | The Nov. 3 capture showed white, XXS–XXL, $19.90, size guidance, 4.7 rating, 999+ reviews, and a Bestseller label. | Everyday-basic retail makes variant selection and reassurance prominent. Those page cues do not prove conversion or audience preference. |
+| [Stüssy Basic Tee — White](https://www.stussy.com/products/1905000-basic-stussy-tee-white?country=US) | Reviewed Nov. 12. Displayed $45, a relaxed fit, 6.5 oz cotton jersey, 100% cotton, a small brand print, and a garment-flat measurement chart. | A streetwear basic can balance brand character with practical size information. It is a finished, branded shirt, not a blank. |
+| [Brain Dead Logohead T-shirt — White](https://wearebraindead.com/collections/all/products/brain-dead-logo-head-t-shirt-white-1?variant=45496768659587) | Reviewed Nov. 12. Displayed $54, white, 100% cotton, a high-density chest graphic, size choices XS–XXL, and a notify-when-available control. Stock was not independently confirmed. | The art-led graphic is the finished offer. This supports a contrast between buyer-created expression and a label's completed graphic; it does not show that customers want a DIY shirt. |
+| [Michaels blank T-shirt search](https://www.michaels.com/search?q=blank%20t-shirt) / [Gildan](https://www.gildan.com/) | The Nov. 3 record captured a Michaels cart with a white, size-L Gildan tee at $3.29. Checkout did not complete; the Gildan U.S. site returned 403 in that session. | A low-price blank is already available through a craft retailer. Attribute the interface and cart to Michaels, not Gildan. |
+| [Custom Ink products](https://www.customink.com/products/) | The Nov. 3 record captured a white Gildan Softstyle option from $7.75 per item, a minimum quantity of one, and design/order-planning tools. A final quote was not reached. | Custom Ink already provides a route for buyer-designed apparel. Blank Theory must describe its own offer accurately and not imply printing or group-order service. |
 
-**Observed:** page text, controls, displayed price snapshots, available size or design tools, and where each observed buying path stopped.
+Prices, ratings, inventory, and page states are dated observations and can change. The older snapshots are preserved in the [Brand Studio competitive research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md). The source list and method are on [Sources](/sources); the finding-to-feature trace is on [Research](/research).
 
-**Interpretation:** archetypes, design language, and possible persuasion cues are readings of the observed pages. They are not the companies' stated strategy, proof of customer motivation, or proof that a cue increased sales.
+## Evidence and interpretation
 
-**Not measured:** market share, total addressable market, customer satisfaction, conversion, brand awareness, purchase intent, product quality, paint performance, or checkout completion.
+**Observed:** product names, colors, displayed prices, size controls, material and fit statements, graphics, page cues, and where the Nov. 3 purchase paths stopped.
 
-Prices, ratings, availability, and page details change. The values above belong to dated captures, not current quotes or like-for-like comparisons.
+**Interpretation:** “everyday basic,” “maker-led blank,” “finished-design streetwear,” brand character, and possible persuasion roles are readings of those pages. They do not establish the brands' internal strategy, customer motives, market share, sales effects, or demand for Blank Theory.
 
-## Practical gap to explore
+**Not measured:** Blank Theory's fabric, fit, care, supplier, paint/marker compatibility, customer demand, satisfaction, conversion, or purchase intent. No order or material test was completed.
 
-The strongest opportunity is not a bare “white shirt as canvas” slogan: Custom Ink already makes customization explicit, and Michaels offers a blank. The more useful question is whether Blank Theory can make choosing and using this exact shirt clearer for creative people.
+## What this suggests
 
-That could mean a trustworthy product page with actual garment views, verified fit and care details, a simple guide to creative options, and clear boundaries about what is included. Paint or marker compatibility must be tested before any such claim appears.
+The useful comparison is between (1) a plain blank selected for the buyer's own project and (2) a finished graphic selected for the label's point of view. UNIQLO and Michaels help describe basic and blank-retail alternatives; Custom Ink represents a customization service. None is proof of Blank Theory's audience or product performance.
 
-See [the opportunity and validation plan](/opportunities) and [sources and limits](/sources).
+For the current concept, the recommended next step is a product page that clearly shows the exact blank, verified fit/material/care facts, and what is included. An optional creative guide can add value only after its techniques are tested or clearly identified as unverified. See [Research-to-design record](/research) and [Product opportunities](/opportunities).

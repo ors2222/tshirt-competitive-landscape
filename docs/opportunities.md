@@ -1,54 +1,55 @@
 # Product opportunities and next decisions
 
-These are proposals for review, not validated customer needs. The existing Brand Studio work describes creative self-expression as the primary audience hypothesis and children/activity/gifting as a contrasting secondary hypothesis. Neither has been validated with users.
+These are proposals to investigate, not validated customer needs. The existing Brand Studio work describes creative self-expression as the primary audience hypothesis and children/activity/gifting as a contrasting possibility. This repo now compares the maker-led blank with finished-design streetwear; neither persona has been validated.
 
-## What to do next, in order
+## Working audience and alternatives
 
-### 1. Establish the actual shirt
+- **Selected working audience hypothesis:** a creative wearer who wants a plain white shirt for their own expression. This is a project direction carried forward from Brand Studio, not an interview finding.
+- **Contrasting position:** a graphic-led streetwear wearer choosing a completed design, as illustrated by Stüssy and Brain Dead product pages.
+- **Earlier alternative to revisit only if useful:** a child/activity/gift buyer. The available desk research does not tell us whether this group should be prioritized.
 
-Before finalizing a brand promise, identify the blank and obtain its exact manufacturer product page or sample. Record fabric composition, care label, available sizes, measurements, supplier, and any customization constraints. The current loose “relaxed/boxy” description does not establish the garment's actual fit.
+See [Research](/research) for the source/date table, persona hypotheses, and the full finding → feature → check path.
 
-**Decision unlocked:** what the product page can safely say about fit, feel, care, and material.
+## Decisions unlocked by the next evidence
 
-### 2. Test the creative-use idea
+### 1. Identify the exact blank
 
-If paint or markers are central, run a small, disclosed material test on the exact shirt: record the medium, application, drying, washing, and resulting appearance. Ask the manufacturer for care or compatibility information as a second source. Until this is done, describe paint use as a question under investigation.
+Get the supplier and exact product page or sample. Record material, care label, labeled-size measurements, fit, supplier, available sizes, and authorized garment images.
 
-**Do not promise:** “paint-ready,” permanent results, machine-wash performance, or included supplies without direct evidence.
+**Unlocks:** safe product-page claims about fabric, fit, feel, care, and measurements.
 
-### 3. Learn which audience problem matters
+### 2. Verify creative-use claims
 
-Talk with a few people who make or wear customized clothing. Ask about the last time they wanted a plain shirt, how they chose one, what they wanted to do with it, what made them hesitate, and how they judge fit and care. Do not lead with the Blank Theory idea. Keep this exploratory and do not present a small convenience sample as representative.
+If paint or markers matter, ask the manufacturer and test the exact shirt with the intended medium and care steps. Record application, drying, wash method, and observed result.
 
-Compare the creative-wearer hypothesis with the child/activity/gift hypothesis only if there is still a reason to pursue both.
+**Unlocks:** whether a specific creative-use statement is supportable.
 
-### 4. Compare page concepts with the same facts
+**Until then, do not promise:** “paint-ready,” permanent results, machine-wash durability, included supplies, or any untested finish.
 
-Keep garment, price, sizes, facts, and button constant. Try three low-cost page directions:
+### 3. Learn which problem matters
 
-1. **The Clear Basic:** product-forward photos and verified details, with a clean route to select a size.
-2. **The Creative Guide:** the same product information plus an optional, clearly bounded guide to possible customization methods.
-3. **The Point-of-View Brand:** a stronger visual expression of the idea, while keeping the product easy to see and the buying facts easy to find.
+Use neutral questions with people who have recently bought or customized plain shirts: What did they choose? What did they want to do with it? What details did they check? What caused hesitation? Keep any small convenience sample clearly limited.
 
-Ask visitors what they think is being sold, what they would expect to receive, which detail is missing, and what they would do next. This tests comprehension and preference in a small review; it does not prove purchases or market demand.
+**Unlocks:** whether the creative wearer remains the most useful audience hypothesis or the alternative deserves a closer look.
 
-## Evidence to capture in the portfolio
+### 4. Review the page direction with the same facts
 
-- What question was being answered and who the page was for.
-- The source evidence and uncertainties behind the chosen product facts.
-- Which concept was selected and why.
-- A small prototype and the exact feedback prompts used.
-- What people misunderstood or asked for.
-- What changed after feedback—and what remains unknown.
+Compare the Clear Basic, Creative Guide, and Point-of-View concepts with the same garment, price, sizes, and verified facts. Ask what is being sold, what the visitor expects to receive, which information is missing, and what they would do next.
 
-## Claims to hold until verified
+**Unlocks:** comprehension feedback on the presentation, not proof of sales or market demand. The planned review is not an observed result.
 
-| Claim area | What must be checked first |
+## Honest persuasion
+
+Use clear garment photography, accurate details, prices, and limitations to help someone decide. A social-proof cue is appropriate only when the project has real, attributable reviews or sales evidence. Do not invent scarcity, testimonials, “best seller” status, sustainability, ethics, or results.
+
+## Claims to hold until checked
+
+| Claim area | Evidence needed |
 | --- | --- |
-| Fit or “boxy” silhouette | Identify the exact garment and record flat measurements by labeled size; obtain authorized garment images. |
-| Fabric, hand-feel, quality | Manufacturer source or physical sample; avoid vague superiority claims. |
-| Paint, marker, or wash durability | Test the exact garment and medium using a documented method. |
-| Audience demand or satisfaction | Real conversations or usability review; do not invent testimonials or rating counts. |
-| Sustainability, ethics, manufacturing | Specific supplier documentation for the exact blank. |
+| Relaxed/boxy fit | Exact product identity and flat measurements by size. |
+| Fabric, hand-feel, quality | Manufacturer documentation or direct sample observation. |
+| Paint/marker and wash durability | A documented test on the exact garment and medium. |
+| Audience demand or satisfaction | Actual conversations or review outcomes with sample limits stated. |
+| Sustainability, ethics, manufacturing | Specific evidence for the exact blank and supply chain. |
 
-The site should make uncertainty easy to see. That credibility is more valuable than filling gaps with polished but unsupported copy.
+Keep uncertainty visible. A clear explanation of what is known, what is included, and what is still being checked is stronger than unsupported product copy.
