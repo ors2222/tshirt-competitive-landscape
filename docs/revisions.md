@@ -1,5 +1,12 @@
 # Revisions
 
+## November 16, 2026 — Site check and shipping evidence
+
+- Added Omari's reported navigation/source-link check, out-of-stock observation, review/fit interpretation, and design ideas with their evidence limits on [Research](research.md).
+- Compared current official shipping policies for UNIQLO, Michaels, Custom Ink, Stüssy, and Brain Dead. The policies use different products and timing definitions, so the record does not claim Blank Theory is faster.
+- Added a product-specific measurement and sustainability evidence request to [issue #1](https://github.com/ors2222/tshirt-competitive-landscape/issues/1). Exact Blank Theory shirt, measurements, and sustainability facts remain unknown.
+- The policy comparison and page additions are desk research, not checkout estimates or observed deliveries. No order, customer interview, shipping test, or garment test was completed.
+
 ## November 12, 2026 — Research-to-design update
 
 - Added [Research](research.md) with dated observations from UNIQLO, Michaels/Gildan, Custom Ink, Stüssy, and Brain Dead; two position and persona hypotheses; a proposed audience; and an explicit evidence → feature → check path.

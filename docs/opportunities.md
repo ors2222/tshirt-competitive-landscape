@@ -38,6 +38,12 @@ Compare the Clear Basic, Creative Guide, and Point-of-View concepts with the sam
 
 **Unlocks:** comprehension feedback on the presentation, not proof of sales or market demand. The planned review is not an observed result.
 
+### 5. Check shipping before making a speed claim
+
+The reviewed policies show different processing and transit conventions, while some competitors offer rush, express, pickup, or same-day options. Once the exact blank and fulfilment route are known, compare a clearly stated standard estimate for a fixed destination and keep processing separate from transit. A shipping-speed advantage is not established for Blank Theory.
+
+**Unlocks:** whether the product page can show a product-specific delivery estimate or whether it should simply disclose the supplier's stated timeline.
+
 ## Honest persuasion
 
 Use clear garment photography, accurate details, prices, and limitations to help someone decide. A social-proof cue is appropriate only when the project has real, attributable reviews or sales evidence. Do not invent scarcity, testimonials, “best seller” status, sustainability, ethics, or results.
@@ -50,6 +56,7 @@ Use clear garment photography, accurate details, prices, and limitations to help
 | Fabric, hand-feel, quality | Manufacturer documentation or direct sample observation. |
 | Paint/marker and wash durability | A documented test on the exact garment and medium. |
 | Audience demand or satisfaction | Actual conversations or review outcomes with sample limits stated. |
-| Sustainability, ethics, manufacturing | Specific evidence for the exact blank and supply chain. |
+| Sustainability, ethics, manufacturing | Specific supplier documentation for the exact blank and its production; keep unsupported claims out. |
+| Faster delivery or shipping estimate | Exact product, stock, fulfillment origin, cutoff, service area, and a comparable stated delivery method/estimate. |
 
 Keep uncertainty visible. A clear explanation of what is known, what is included, and what is still being checked is stronger than unsupported product copy.

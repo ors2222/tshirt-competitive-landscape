@@ -1,6 +1,6 @@
 # Research-to-design record
 
-**Reviewed:** November 12, 2026  
+**Reviewed:** November 16, 2026  
 **Project:** Blank Theory, a working concept for a plain white T-shirt  
 **Status:** Desk research updated; audience is a hypothesis; classmate review is requested and pending.
 
@@ -8,7 +8,7 @@
 
 How should the Blank Theory site present a creative white T-shirt so a prospective wearer can understand what is being sold, judge the fit and garment facts, and decide whether the shirt suits their own creative use—without implying that customization, supplies, or paint performance are included or verified?
 
-This is a small comparison of pages and offers, not a controlled market study. The November 3 observations below are retained from the existing [Brand Studio research record](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md). I reviewed the first-party Stüssy and Brain Dead pages on November 12. Product pages, stock, prices, and ratings can change.
+This is a small comparison of pages and offers, not a controlled market study. The November 3 observations below are retained from the existing [Brand Studio research record](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md). The first-party Stüssy and Brain Dead pages were reviewed on November 12. Shipping policies for the comparison set were reviewed on November 16. Product pages, stock, prices, shipping terms, and ratings can change.
 
 ## Evidence: what the pages showed
 
@@ -45,6 +45,30 @@ The proposed brand character is expressive and maker-friendly, with the shirt ke
 
 The first website feature to develop from this research is therefore a **clear product-information section for the exact blank**, with an optional creative-use guide only after the limits and evidence are stated. This is a design proposal; it does not claim that the blank is suitable for paint.
 
+## Website check and shipping research
+
+**Learner-reported site check (November 16, 2026):** Omari reports that the published site links he tried opened the intended pages, including the original product/listing sites. Some linked listings appeared out of stock. He also reports that the concepts page shows directions aligned with the visual options he is considering. This records his browser observation; inventory can change, and this check was not independently observed by Codex.
+
+**Review and design interpretation:** Omari says he checked reviews and saw high ratings on several listings. The exact product pages, rating values, and capture dates were not recorded, so those ratings should not be repeated as facts until each is captured. His interpretation is that ratings/reviews work as social-proof cues and that visual style and fit details appeal to each brand's audience. These are interpretations of the pages, not evidence that the cues cause sales or that every visitor responds the same way.
+
+The Stüssy product page explicitly says “relaxed fit” and provides garment-flat measurements. Do not generalize that description to every competitor or to Blank Theory's shirt. A useful product-page addition would be actual measurements for the exact Blank Theory garment, plus any sustainability information the supplier can document for that product. Those Blank Theory facts remain unverified; see [issue #1](https://github.com/ors2222/tshirt-competitive-landscape/issues/1).
+
+### Shipping policies reviewed November 16, 2026
+
+| Brand/source | Published timing and conditions | What can be concluded |
+| --- | --- | --- |
+| [UNIQLO U.S. shipping options](https://faq-us.uniqlo.com/articles/en_US/FAQ/Which-shipping-options-do-you-offer-and-how-much-do-they-cost/) | Home Standard: 3–7 working days; Priority: 2–3; Express: 1–2. The FAQ says estimates vary with product availability and the expected date appears at checkout. | Expedited options exist, so Blank Theory cannot claim to be faster than UNIQLO generally. |
+| [Michaels shipping policy](https://www.michaels.com/shipping-policy) | Normal processing: 1–3 business days. Standard delivery: 3–5 business days in the contiguous U.S. Express (2 business days) and same-day are limited to eligible items/locations and have order cutoffs. | The generic policy does not establish that the specific Gildan listing qualifies for a faster method. A marketplace seller may have a separate policy. |
+| [Custom Ink delivery options](https://www.customink.com/help_center/delivery-options) | Custom-print standard delivery is estimated at two weeks; rush is one week; a three-business-day Super Rush option is available for some products under stated conditions. | This includes custom production and is a different offer from shipping one blank tee. It is not a direct delivery comparison. |
+| [Stüssy Basic Tee product page](https://www.stussy.com/products/1905000-basic-stussy-tee-white?country=US) and [terms](https://www.stussy.com/pages/legal) | The product page lists Standard at $9 (3–7 business days) and Express at $15 (2–3 business days). Separately, the terms say orders are processed and shipped within 3–7 business days; they do not establish one total delivery time for every address. | Report the page's stated options and the separate processing statement; do not add or combine them into an unsupported total. |
+| [Brain Dead shipping policy](https://wearebraindead.com/pages/refund-policy) | For products without a product-specific estimate, processing may take 4–5 business days, sometimes sooner. Specialty products may be delayed. The policy does not state a complete transit window. | A processing estimate is not a delivery estimate. |
+
+These are policy statements checked on November 16, not observed deliveries or like-for-like checkout quotes. Destinations, stock, cutoffs, product eligibility, custom production, and processing methods differ.
+
+**Interpretation and design decision:** The pages do not support a general “faster shipping than competitors” claim. Some comparison brands publish faster choices, and Custom Ink's standard time includes custom production. If Blank Theory can confirm a reliable fulfilment route for its exact shirt, the site could show a product-specific stock status and delivery estimate with its conditions. Otherwise, state only the supplier's verified processing and shipping terms.
+
+**Planned check—not an observed result:** identify the exact blank and ship-from route; compare clearly labeled estimates for a fixed destination and standard method; keep processing separate from carrier transit; verify any express option and eligibility. Do not publish a speed advantage until Blank Theory's actual route supports it.
+
 ## Peer review and decision history
 
 Peer review is requested in [issue #6](https://github.com/ors2222/tshirt-competitive-landscape/issues/6). The request asks a classmate to open the Brain Dead source, trace one observation into the selected audience, proposed feature, and check, explain the audience back, and question an observation or inference.
@@ -53,4 +77,4 @@ Peer review is requested in [issue #6](https://github.com/ors2222/tshirt-competi
 
 ## AI assistance and limits
 
-ChatGPT Codex helped inspect the existing repository and cited pages, compare the observations, and draft and organize this record. Product claims above were checked against the linked first-party pages where available; the older captures are attributed to the existing Brand Studio research record. Interpretations and persona details are labeled as hypotheses. No customer interview, purchase, garment test, peer result, or user-test result was generated in this update.
+ChatGPT Codex helped inspect the existing repository and cited pages, compare the observations, and draft and organize this record. Product claims above were checked against the linked first-party pages where available; the older captures are attributed to the existing Brand Studio research record. Interpretations and persona details are labeled as hypotheses. The Nov. 16 site-check observations are attributed to the learner. Shipping statements were checked against linked first-party policies. No purchase, delivery trial, garment test, customer interview, or peer result was generated in this update.

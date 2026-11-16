@@ -17,6 +17,12 @@ These references occupy different roles. The price and product examples are not 
 
 Prices, ratings, inventory, and page states are dated observations and can change. The older snapshots are preserved in the [Brand Studio competitive research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md). The source list and method are on [Sources](/sources); the finding-to-feature trace is on [Research](/research).
 
+## Shipping, stock, and availability
+
+Shipping options are another useful interface detail, but the published estimates are not directly comparable: they cover different products, processing steps, destinations, and service levels. In the Nov. 16 policy check, UNIQLO listed 3–7 working days for Standard home delivery and 1–2 days for Express; Michaels listed 1–3 days of processing plus separate delivery options, with same-day restricted to eligible products and locations; Custom Ink estimated two weeks for custom-print standard delivery and offered rush options on some products. Stüssy displayed Standard and Express windows but its terms separately describe processing and shipment; Brain Dead's general policy gives a possible processing window when no product estimate is shown, not a complete delivery window. See the [source-dated comparison](/research) and [official policy links](/sources).
+
+**Interpretation:** The comparison does not justify a blanket claim that Blank Theory is faster. A future page could show accurate stock and a product-specific delivery estimate if the exact blank and fulfillment route support it.
+
 ## Evidence and interpretation
 
 **Observed:** product names, colors, displayed prices, size controls, material and fit statements, graphics, page cues, and where the Nov. 3 purchase paths stopped.
