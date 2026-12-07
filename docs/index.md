@@ -52,7 +52,7 @@ Start at [Research-to-design record](/research) to follow a dated source observa
 - [Product opportunities](/opportunities) lists evidence to gather before making product claims.
 - [Design concepts](/concepts) keeps proposed page directions untested until review.
 - [Sources and method](/sources) links to original pages and research limits.
-- [Project plan and issues](/project-plan) and [revisions](/revisions) record open work and material updates.
+- [Project plan and issues](/plan) and [revisions](/revisions) record open work and material updates.
 
 The storefront implementation remains in the separate [Brand Studio repository](https://github.com/ors2222/is117-brand-studio).
 
