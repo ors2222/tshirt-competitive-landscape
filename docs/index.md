@@ -38,6 +38,10 @@ The original competitor capture is dated **November 3, 2026**. Stüssy and Brain
 <strong>Current working direction:</strong> Design for the creative wearer who may want to make a plain white tee their own. This is an unvalidated audience hypothesis. Show the exact shirt and verified facts; do not promise paint compatibility or imply supplies and printing are included.
 </div>
 
+## Live storefront
+
+[Open the Blank Theory demo storefront](https://ors2222.github.io/is117-brand-studio/) · [view the source repository](https://github.com/ors2222/is117-brand-studio) · [Review 2 issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). This is a fictional classroom prototype: no payment, real order, account, or shipment is created.
+
 ## Research trail
 
 Start at [Research-to-design record](/research) to follow a dated source observation into the working audience, proposed product-page feature, and check. The peer review request is open in [GitHub issue #6](https://github.com/ors2222/tshirt-competitive-landscape/issues/6); classmate feedback and reviewer retry are still pending.
@@ -51,3 +55,4 @@ Start at [Research-to-design record](/research) to follow a dated source observa
 - [Project plan and issues](/project-plan) and [revisions](/revisions) record open work and material updates.
 
 The storefront implementation remains in the separate [Brand Studio repository](https://github.com/ors2222/is117-brand-studio).
+
