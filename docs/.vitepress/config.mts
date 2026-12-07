@@ -13,7 +13,7 @@ export default defineConfig({
       { text: 'Opportunities', link: '/opportunities' },
       { text: 'Concepts', link: '/concepts' },
       { text: 'Sources', link: '/sources' },
-      { text: 'Plan & revisions', link: '/project-plan' }
+      { text: 'Plan & revisions', link: '/plan' }
     ],
     sidebar: [
       { text: 'Market review', items: [
@@ -23,7 +23,7 @@ export default defineConfig({
         { text: 'Product opportunities', link: '/opportunities' },
         { text: 'Design concepts', link: '/concepts' },
         { text: 'Sources and method', link: '/sources' },
-        { text: 'Project plan and issues', link: '/project-plan' },
+        { text: 'Project plan and issues', link: '/plan' },
         { text: 'Revisions', link: '/revisions' }
       ]}
     ],
