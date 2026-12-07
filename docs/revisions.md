@@ -23,3 +23,9 @@
 - GitHub Pages is configured for Actions. Workflow run [#42063379109](https://github.com/ors2222/tshirt-competitive-landscape/actions/runs/42063379109) succeeded on attempt 2 and reported [the published site URL](https://ors2222.github.io/tshirt-competitive-landscape/) for commit `7d9e793370bdd880afcb653a79fc705223ad8f08`.
 - Direct browser review of the hosted `github.io` domain remains pending; issue [#4](https://github.com/ors2222/tshirt-competitive-landscape/issues/4) stays open for that review.
 
+
+## December 7, 2026 — Color references added for Version B
+
+- Compared the Creator brand promise with official references from UNIQLO UT, Threadless, and Colorful Standard.
+- Reframed Version B with a warm ivory, plum, coral, teal, and lime palette while keeping its editorial layout and shared checkout.
+- The reference pages inform the direction; the palette and color meanings are project choices, not copied designs or universal associations.
