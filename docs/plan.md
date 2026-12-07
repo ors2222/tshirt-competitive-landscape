@@ -32,6 +32,16 @@ This board turns the current white T-shirt research into reviewable decisions. I
 - **Visual choice:** the learner chose the postmodernist-leaning hero because its layered panels felt distinctive and individual, while asking that styling not overshadow the shirt. The paired modernist and postmodernist explorations hold the product and copy constant. Keep the existing HTML/CSS/JavaScript architecture: it already supports the page and interactions without introducing a framework.
 - **AI-drafted ethical persuasion ideas, not yet learner-approved:** a free, no-sign-up creative prompt on the Mission page (reciprocity); and an optional “Compare measurements before choosing” link to help a visitor voluntarily inspect the learner-supplied chart before deciding on a size (commitment/consistency). The link is not a purchase commitment, and selecting a required size alone is not being counted as this principle. Do not claim either approach improves sales.
 
+### Version B color research and direction
+
+On December 7, the learner asked for Version B to feel more colorful and to express the idea of putting thoughts and motion on stage. The Creator brand promise is a plain white T-shirt as a canvas for a personal point of view.
+
+- [UNIQLO UT’s official magazine](https://www.uniqlo.com/us/en/contents/feature/ut-magazine/about/) frames T-shirts as messages that let wearers share interests and culture through art, music, film, and more. This supports the store’s self-expression promise.
+- [Threadless artist shops](https://www.threadless.com/artists) features independent artists and describes purchases as supporting their work. Blank Theory is not an artist marketplace; the useful reference is its visible emphasis on the maker.
+- [Colorful Standard’s tee collection](https://colorfulstandard.com/en-us/collections/tees) shows a simple tee offered in a wide color range, including Red Tangerine, Ultra Violet, and Kelly Green. This shows how color can give an otherwise simple garment a memorable brand presentation.
+
+The revised Version B keeps its modernist page structure and introduces warm ivory as the canvas, deep plum for legible type and the stage backdrop, coral for bold action, teal for openness, and lime for energy. These associations are the project’s design interpretation rather than universal color meanings. The shirt remains white and visually central, and body text and primary controls keep strong dark-on-light or light-on-dark contrast. The assignment requires two comparable stores and the same purchase flow; the modernist/postmodernist labels are the project’s comparison choices, not a required style pairing.
+
 ### React documentary connection
 
 The documentary's distinction between components and state maps to this store. The shared header/menu and footer repeat across pages and would be reusable components in a React version. The chosen size, cart contents, drawer visibility, and saved order history change as the shopper interacts; this static HTML/CSS/JavaScript version tracks those values in JavaScript and saves cart/receipt state in browser `localStorage`. The store itself does not use React. Explain this idea in your own words when presenting.
