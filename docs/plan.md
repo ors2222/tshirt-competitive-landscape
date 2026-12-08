@@ -23,7 +23,7 @@ This board turns the current white T-shirt research into reviewable decisions. I
 
 ## Review 2 — storefront and demo checkout plan
 
-**Status:** The storefront implementation described here is merged into the [Brand Studio repository](https://github.com/ors2222/is117-brand-studio) through [PR #5](https://github.com/ors2222/is117-brand-studio/pull/5) and is live at the [Blank Theory storefront](https://ors2222.github.io/is117-brand-studio/). The work is tracked by [Review 2 issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). This section is the direct Plan record for the project. Review 4 code/repository feedback has been received; the uncoached live baseline and the same-peer retest are still pending. Audience and product-fit assumptions remain unvalidated.
+**Status:** The storefront implementation described here is merged into the [Brand Studio repository](https://github.com/ors2222/is117-brand-studio) through [PR #5](https://github.com/ors2222/is117-brand-studio/pull/5) and is live at the [Blank Theory storefront](https://ors2222.github.io/is117-brand-studio/). The work is tracked by [Review 2 issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). This section is the direct Plan record for the project. Review 2 story/test feedback and Review 4 code/repository feedback have been recorded; the uncoached live baseline and same-peer retest are still pending. Audience and product-fit assumptions remain unvalidated.
 
 ### Research, identity, and design
 
@@ -55,6 +55,12 @@ The documentary's distinction between components and state maps to this store. T
 | As a shopper, I want my selected sizes and quantities to remain in the demo cart after reload or reopening the browser so I do not have to rebuild it. | Add a size, reload and reopen with the same browser storage, then confirm the item and count remain until the cart is emptied. |
 | As a shopper, I want to enter sample delivery details, review my quantities and fictional total, place a demo order, and find its reference and total in order history after reload so I can follow a familiar checkout journey. | Invalid ZIP input must not advance from delivery; name and address remain optional; valid sample input advances to a review step. Check that two size-M shirts total $56, Back returns to delivery without losing the ZIP, the cart empties after placing the demo order, and the same reference and total appear in browser-local order history after reload. |
 | As a shopper, I want the cart icon or “View demo bag” action to open a side drawer with my product thumbnail, size, quantity, prices, and a checkout button so I can review or continue without losing my place. | Open the drawer from both triggers; check the image and line-item details, total, close button, Escape/focus return, dimmed backdrop, checkout route, and usable 375px layout. |
+
+### Review 2 peer feedback and plan revision
+
+On December 7, classmate @itssfariha-lab described the creative-shopper story and a check for choosing size M, buying two shirts, reviewing the fictional $56 total, completing checkout, reloading, and finding the same reference and total. Their [comment on Brand Studio issue #4](https://github.com/ors2222/is117-brand-studio/issues/4#issuecomment-7473384886) also recommends starting with an empty cart in each version, checking invalid size and ZIP feedback, and comparing the two shopping paths. They tentatively prefer B’s direct product path, while valuing A’s stronger brand introduction.
+
+**How the plan changed:** the peer’s sequence is now the comparison check: start each version with an empty cart; try the same size and quantity; check total and invalid-entry feedback; place a fictional order; reload; then confirm the same reference and total in Order History. I also accept the suggestion to make cart quantity easier to adjust and keep A’s introduction optional, as recorded in [Brand Studio PR #11](https://github.com/ors2222/is117-brand-studio/pull/11). The preference for B is still a hypothesis because this was a repository/code review, not an observed live checkout. The uncoached live comparison and same-classmate retry remain pending.
 
 ### Demo checkout, persistence, and privacy
 
